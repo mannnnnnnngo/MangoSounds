@@ -1,12 +1,12 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "publishedAt": "2026-12-14",
-  "notes": "- Updates now arrive within 5 minutes: MangoSounds checks every 3 minutes, downloads in the background and installs itself after a 60-second countdown (never while you're listening or making a video). Your file and breath choices open again right after.\n- Updates page and Settings explain and control this.",
-  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.1/MangoSounds-1.1.1-mac.zip",
-  "macSha256": "b6ce2ed0a6dcc91bd267487630cc3d3c72b48619c5ce31eb2c6832510726e6e0",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.1/mangosounds-1.1.1.dmg",
-  "sha256": "4f84be51465e43989dbd0d5d567b4d6dfa4f999cfe250b6de8cc2122358dda16",
-  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.1/mangosounds-1.1.1-windows-setup.exe",
-  "windowsSha256": "26d9e8d4ff69109ec98a5284b8638ad0251ef52eca141f759944af079eaec3fe",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.1.1"
+  "notes": "- Much faster breath finding: it used about 2.7 GB of memory on a 15-minute recording (which made Macs crawl); now about 190 MB.\n- The sensitivity slider is instant (0.06 s instead of re-analysing the whole recording).\n- Opening a file is quicker (both audio copies decode at the same time).\n- Videos render about twice as fast.",
+  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.2/MangoSounds-1.1.2-mac.zip",
+  "macSha256": "9dc2fd3034307b3fff7eb9530792e19ab0496588874f24bdf7e2c27a37c6014c",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.2/mangosounds-1.1.2.dmg",
+  "sha256": "1a0633a567b8b18603df5e1f0bd721d0728faae6bf0d256607f9e7bc865e9557",
+  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.2/mangosounds-1.1.2-windows-setup.exe",
+  "windowsSha256": "acf61886c0de3c2868a538e207a51d948e023746c9545176f71f1a42dfe71b2d",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.1.2"
 }
