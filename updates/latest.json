@@ -1,12 +1,12 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "publishedAt": "2026-12-14",
-  "notes": "- Fixed \"Couldn't check for updates\" on Mac: the app couldn't make secure connections to GitHub. Updates and the What's new list work again.\n- Clearer messages when there's no internet.",
-  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.3/MangoSounds-1.1.3-mac.zip",
-  "macSha256": "bba1dfd9653b3f054a267c4af4b1829dcd159ebe45f386bc079abb7fd203b779",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.3/mangosounds-1.1.3.dmg",
-  "sha256": "e5a2359522382a69d9915c8f65094e0d16735de175094102572a763031a25e7d",
-  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.3/mangosounds-1.1.3-windows-setup.exe",
-  "windowsSha256": "8b874e21c7c066a72b61add90b5d50142ce2cfdd36271128782c705a21a09aca",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.1.3"
+  "notes": "- Opening a file never looks frozen any more: a \"Reading the audio and finding breaths\u2026\" message shows right after you pick it, and video files (MP4, MOV) play reliably.\n- Videos are made faster, with a time-left estimate.\n- The app keeps a small timing log so slow steps can be found and fixed.",
+  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.4/MangoSounds-1.1.4-mac.zip",
+  "macSha256": "f585c0da94f0cad92181fc76b26ccf1ff62d3b1d14f0b6e7433affac8ad65af1",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.4/mangosounds-1.1.4.dmg",
+  "sha256": "0f467d86de273342e25994671ee81e98c165e2ab3e569d7132f2df89a2c65029",
+  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.4/mangosounds-1.1.4-windows-setup.exe",
+  "windowsSha256": "41f1dbd49e4c7087fd0557aba1cb99ead437024e2a415ea7f6d65db204eeb49c",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.1.4"
 }
