@@ -12,7 +12,7 @@ Made by Mingyu 🧑‍💻
 
 ![macOS](https://img.shields.io/badge/macOS-11%2B-202020?style=for-the-badge&logo=apple&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0.0-FFB300?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.1.0-FFB300?style=for-the-badge)
 ![Price](https://img.shields.io/badge/price-free-2EA043?style=for-the-badge)
 
 </div>
@@ -41,7 +41,7 @@ Made by Mingyu 🧑‍💻
 
 Get them from the [latest release](https://github.com/mannnnnnnngo/MangoSounds/releases/latest).
 
-**Mac** (Apple silicon): download `mangosounds-1.0.0.dmg`, drag MangoSounds onto Applications.
+**Mac** (Apple silicon): download `mangosounds-1.1.0.dmg`, drag MangoSounds onto Applications.
 The app isn't signed with a paid Apple developer account, so the first time, if macOS says it
 can't be opened or is damaged, run this once in Terminal and open it again:
 
@@ -49,7 +49,7 @@ can't be opened or is damaged, run this once in Terminal and open it again:
 xattr -dr com.apple.quarantine /Applications/MangoSounds.app
 ```
 
-**Windows**: download `mangosounds-1.0.0-windows-setup.exe` and run it. It installs just for you
+**Windows**: download `mangosounds-1.1.0-windows-setup.exe` and run it. It installs just for you
 (no admin needed). If SmartScreen appears: *More info → Run anyway*.
 
 ## ⚖️ Licence

@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publishedAt": "2026-12-14",
-  "notes": "First release: breath remover (turn down or cut out) and sound waves (PNG + MP4 video), self-updating.",
-  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.0.0/MangoSounds-1.0.0-mac.zip",
-  "macSha256": "8dab44eff3069b14f9b4a8f897be6954590c95478bd88ca1c60c6035f257f769",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.0.0/mangosounds-1.0.0.dmg",
-  "sha256": "701ede4ea80dada646b9c31d698d906cd62038e441da643e052e879288c6d6e5",
-  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.0.0/mangosounds-1.0.0-windows-setup.exe",
-  "windowsSha256": "48796924fac4844349df644b54775941c3974f70b7020405e4e6b1706a578789",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.0.0"
+  "notes": "- Fixed: you can now pause in the middle of listening (Listen to cleaned turns into Pause, and the space bar can't press the last button you clicked)\n- New Settings page: starting values for breaths, save format and file name, video frame rate and quality, progress bar, background blur, follow the playhead, space bar, automatic updates\n- New Updates page: your version, Check now, Restart to update, and what's new in every release\n- New tutorial: a short guided tour the first time you open the app and the editor, and a Tutorial button to see it again\n- Stop and skip 5 seconds buttons, and the arrow keys skip too",
+  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.0/MangoSounds-1.1.0-mac.zip",
+  "macSha256": "747bb7539d016770208d3d08c56352396daec7179136933b0c0ab6af656b94d7",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.0/mangosounds-1.1.0.dmg",
+  "sha256": "6ff6dcb7a6aea80a9eb9344bd633136464c7be78f14063eb8c211529fedd2004",
+  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.0/mangosounds-1.1.0-windows-setup.exe",
+  "windowsSha256": "e4e96f5e82bd857db4f3358a4133f99c59d0845e434d3ac71ba971428ba753f3",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.1.0"
 }
