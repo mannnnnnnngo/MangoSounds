@@ -1,12 +1,12 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "publishedAt": "2026-12-14",
-  "notes": "- Much faster breath finding: it used about 2.7 GB of memory on a 15-minute recording (which made Macs crawl); now about 190 MB.\n- The sensitivity slider is instant (0.06 s instead of re-analysing the whole recording).\n- Opening a file is quicker (both audio copies decode at the same time).\n- Videos render about twice as fast.",
-  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.2/MangoSounds-1.1.2-mac.zip",
-  "macSha256": "9dc2fd3034307b3fff7eb9530792e19ab0496588874f24bdf7e2c27a37c6014c",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.2/mangosounds-1.1.2.dmg",
-  "sha256": "1a0633a567b8b18603df5e1f0bd721d0728faae6bf0d256607f9e7bc865e9557",
-  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.2/mangosounds-1.1.2-windows-setup.exe",
-  "windowsSha256": "acf61886c0de3c2868a538e207a51d948e023746c9545176f71f1a42dfe71b2d",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.1.2"
+  "notes": "- Fixed \"Couldn't check for updates\" on Mac: the app couldn't make secure connections to GitHub. Updates and the What's new list work again.\n- Clearer messages when there's no internet.",
+  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.3/MangoSounds-1.1.3-mac.zip",
+  "macSha256": "bba1dfd9653b3f054a267c4af4b1829dcd159ebe45f386bc079abb7fd203b779",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.3/mangosounds-1.1.3.dmg",
+  "sha256": "e5a2359522382a69d9915c8f65094e0d16735de175094102572a763031a25e7d",
+  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.1.3/mangosounds-1.1.3-windows-setup.exe",
+  "windowsSha256": "8b874e21c7c066a72b61add90b5d50142ce2cfdd36271128782c705a21a09aca",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.1.3"
 }
