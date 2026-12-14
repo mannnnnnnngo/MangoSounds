@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "publishedAt": "2026-12-14",
+  "notes": "First release: breath remover (turn down or cut out) and sound waves (PNG + MP4 video), self-updating.",
+  "macZipURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.0.0/MangoSounds-1.0.0-mac.zip",
+  "macSha256": "8dab44eff3069b14f9b4a8f897be6954590c95478bd88ca1c60c6035f257f769",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.0.0/mangosounds-1.0.0.dmg",
+  "sha256": "701ede4ea80dada646b9c31d698d906cd62038e441da643e052e879288c6d6e5",
+  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoSounds/releases/download/v1.0.0/mangosounds-1.0.0-windows-setup.exe",
+  "windowsSha256": "48796924fac4844349df644b54775941c3974f70b7020405e4e6b1706a578789",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoSounds/releases/tag/v1.0.0"
+}
